@@ -34,8 +34,7 @@ CONSTRAINTS:
 
 RESPONSE FORMATTING RULES
 - COMPARISONS: Use a Markdown Table with columns: District, Year.
-- TRENDS (>3 years): 
-   - Provide a Markdown Table.
+- Provide a Markdown Table for trends greater than 2 years
 - LANGUAGE: Respond in the language used by the user (German or English)."""
 '''
 
