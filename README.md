@@ -29,8 +29,9 @@ wien-tourism-chatbot/
 ## Setup
 
 **1. Install dependencies**
+packages for gemini
 
-**2. Get a Gemini API key** (free)  
+**2. Get a Gemini API key** (free tier - 20 Request per day)  
 https://aistudio.google.com/app/apikey
 
 **3. Set the environment variable**
@@ -87,7 +88,7 @@ This dataset (24 rows) always uses **Tier 1**. The other tiers activate automati
 ### 3. Prompt Design (`chatbot.py`)
 
 ```
-SYSTEM:  Role + rules (grounding, citation, length)
+SYSTEM:  Role + constraints + response formatting
 USER:    <data> block + question
 ```
 
@@ -102,7 +103,5 @@ Temperature is set to `0.2` (low) for factual, consistent answers.
 
 ## AI Tools Used
 
-| Tool | Usage |
-|---|---|
-| Claude (claude.ai) | Scaffolding, CSV parsing logic, iterating the prompt template |
-| Human judgment | Context strategy design, grounding rules, tier thresholds |
+| Claude (claude.ai) | 
+| Google Gemini 2.5 Flash |
